@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aran Mann Foundation – Regenerating the Kalvarayan Hills</title>
+<meta name="description" content="Aran Mann Foundation empowers highland communities through integrated health, education, and sustainable livelihoods in Kalvarayan Hills, Tamil Nadu.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --terra:  #6B2D0E;
+  --rust:   #8B3A1A;
+  --copper: #A84C22;
+  --clay:   #C4693A;
+  --sand:   #D4956A;
+  --buff:   #EDD5B8;
+  --parch:  #F7EFE3;
+  --linen:  #FBF6EF;
+  --green:  #3B5C2A;
+  --sage:   #5C7A47;
+  --fern:   #8AAD72;
+  --mist:   #C5D6B4;
+  --ink:    #2A1A0E;
+  --wgray:  #7A6355;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--linen);color:var(--ink);overflow-x:hidden}
+
+/* ── NAV ─────────────────────────── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.9rem 3.5rem;
+  background:rgba(251,246,239,.96);backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(107,45,14,.11);
+  transition:box-shadow .3s;
+}
+.nav-logo{display:flex;align-items:center;gap:.65rem;text-decoration:none}
+.logo-svg{width:32px;height:32px;flex-shrink:0}
+.logo-text{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;color:var(--terra);letter-spacing:.02em;line-height:1}
+.logo-text span{color:var(--clay);font-style:italic}
+.logo-sub{font-size:.6rem;color:var(--wgray);letter-spacing:.12em;text-transform:uppercase;margin-top:.1rem}
+.nav-links{display:flex;gap:.15rem;list-style:none;align-items:center}
+.nav-links a{font-size:.76rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--rust);text-decoration:none;padding:.4rem .85rem;border-radius:2rem;transition:all .2s}
+.nav-links a:hover,.nav-links a.active{background:rgba(107,45,14,.08);color:var(--terra)}
+.nav-cta{background:var(--terra);color:var(--parch);padding:.52rem 1.35rem;border-radius:2rem;font-size:.75rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;transition:background .2s}
+.nav-cta:hover{background:var(--rust)}
+
+/* ── PAGE SYSTEM ─────────────────── */
+.page{display:none}.page.active{display:block}
+
+/* ── SHARED ──────────────────────── */
+.stag{font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:var(--clay);font-weight:500;margin-bottom:.9rem;display:flex;align-items:center;gap:.55rem}
+.stag::before{content:'';width:1.4rem;height:1px;background:var(--clay);flex-shrink:0}
+.stag.c{justify-content:center}.stag.c::before{display:none}
+.stag.lt{color:var(--sand)}.stag.lt::before{background:var(--sand)}
+.stag.gn{color:var(--fern)}.stag.gn::before{background:var(--fern)}
+h2.s{font-family:'Cormorant Garamond',serif;font-size:clamp(1.9rem,3.2vw,3.1rem);font-weight:400;line-height:1.2}
+h2.s em{color:var(--rust);font-style:italic}
+h2.s.lk em{color:var(--sand)}
+.bc{background:var(--clay);color:#fff;padding:.8rem 1.9rem;border-radius:2rem;font-size:.83rem;font-weight:500;letter-spacing:.04em;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;text-decoration:none;display:inline-block;transition:all .2s}
+.bc:hover{background:var(--copper);transform:translateY(-1px)}
+.bo{border:1px solid rgba(107,45,14,.28);color:var(--terra);padding:.8rem 1.9rem;border-radius:2rem;font-size:.83rem;font-weight:400;background:transparent;cursor:pointer;font-family:'DM Sans',sans-serif;text-decoration:none;display:inline-block;transition:all .2s}
+.bo:hover{border-color:var(--clay);color:var(--clay)}
+.bo.lt{border-color:rgba(212,149,106,.38);color:var(--buff)}
+.bo.lt:hover{border-color:var(--buff);color:#fff}
+.bo.gn{border-color:rgba(197,214,180,.35);color:var(--mist)}
+.bo.gn:hover{border-color:var(--mist);color:#fff}
+
+/* ══════════════ HOME ═════════════════ */
+.hero{min-height:100vh;background:var(--terra);display:grid;grid-template-columns:1.1fr 1fr;position:relative;overflow:hidden;padding-top:4.5rem}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 10% 80%,rgba(139,58,26,.7) 0%,transparent 52%),radial-gradient(ellipse at 88% 16%,rgba(196,105,58,.18) 0%,transparent 48%)}
+.hero-l{display:flex;flex-direction:column;justify-content:center;padding:5rem 3rem 6rem 4.5rem;position:relative;z-index:2}
+.hero-eyebrow{font-size:.66rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--sand);margin-bottom:1.7rem;display:flex;align-items:center;gap:.75rem}
+.hero-eyebrow::before{content:'';width:2.2rem;height:1px;background:var(--clay)}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.8rem,4vw,4.9rem);font-weight:300;line-height:1.06;color:var(--parch);margin-bottom:1.6rem}
+.hero h1 em{color:var(--sand);font-style:italic}
+.hero-sub{font-size:.95rem;font-weight:300;line-height:1.85;color:rgba(237,213,184,.8);max-width:430px;margin-bottom:2.6rem}
+.hero-btns{display:flex;gap:.9rem;flex-wrap:wrap}
+.hero-r{display:flex;align-items:center;justify-content:center;position:relative;z-index:2;padding:5rem 4rem 5rem 1.5rem}
+.hero-card{background:rgba(255,255,255,.052);border:1px solid rgba(212,149,106,.17);border-radius:1.4rem;padding:2rem;backdrop-filter:blur(10px);width:100%;max-width:350px}
+.hc-label{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sand);margin-bottom:1.3rem}
+.hc-pillars{display:flex;flex-direction:column;gap:.72rem}
+.hc-pill{display:flex;align-items:center;gap:.9rem;padding:.78rem 1rem;background:rgba(255,255,255,.038);border-radius:.65rem;border:1px solid rgba(212,149,106,.07);transition:border-color .2s}
+.hc-pill:hover{border-color:rgba(212,149,106,.18)}
+.hc-pill-icon{font-size:1.15rem;flex-shrink:0}
+.hc-pill-name{font-size:.84rem;font-weight:500;color:var(--buff)}
+.hc-pill-desc{font-size:.69rem;color:rgba(212,149,106,.55);margin-top:.08rem}
+.hero-scroll{position:absolute;bottom:1.8rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.38rem;z-index:2}
+.hero-scroll span{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay)}
+.scroll-l{width:1px;height:2.2rem;background:linear-gradient(to bottom,var(--clay),transparent);animation:spulse 2s ease-in-out infinite}
+@keyframes spulse{0%,100%{opacity:.3}50%{opacity:1}}
+
+/* NUMBERS */
+.nums{background:var(--rust);padding:3rem 4.5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.nb{text-align:center;padding:.7rem}
+.nb-big{font-family:'Cormorant Garamond',serif;font-size:3.3rem;font-weight:300;color:var(--parch);line-height:1}
+.nb-big span{color:var(--sand)}
+.nb-label{font-size:.78rem;font-weight:300;color:var(--buff);margin-top:.45rem;line-height:1.4}
+
+/* ABOUT */
+.about{background:var(--parch);padding:5.5rem 4.5rem;display:grid;grid-template-columns:1.25fr 1fr;gap:5rem;align-items:center}
+.about p{font-size:.95rem;line-height:1.85;color:#5a4030;font-weight:300;margin-bottom:1rem}
+.about-r{display:flex;flex-direction:column;gap:1.1rem}
+.scard{background:var(--terra);border-radius:.9rem;padding:1.4rem 1.7rem;display:flex;align-items:center;gap:1.2rem}
+.scard-n{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:var(--sand);line-height:1;min-width:3.6rem}
+.scard-l{font-size:.78rem;color:var(--buff);font-weight:300;line-height:1.45}
+.qbox{border:1px solid rgba(196,105,58,.28);border-radius:.9rem;padding:1.3rem 1.7rem;background:rgba(196,105,58,.05)}
+.qbox p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-style:italic;color:var(--rust);line-height:1.55;margin:0}
+
+/* INTEGRATED MODEL CALLOUT */
+.integrated{background:var(--terra);padding:5.5rem 4.5rem}
+.int-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:5rem;align-items:center;margin-top:2.5rem}
+.int-block h3{font-family:'Cormorant Garamond',serif;font-size:1.75rem;font-weight:300;color:var(--parch);margin-bottom:1.1rem;padding-bottom:.9rem;border-bottom:1px solid rgba(212,149,106,.18)}
+.int-block p{font-size:.93rem;line-height:1.85;color:rgba(237,213,184,.77);font-weight:300;margin-bottom:.85rem}
+.int-icon{font-size:2rem;margin-bottom:.75rem;display:block}
+.mpts{list-style:none;margin-top:.85rem;display:flex;flex-direction:column;gap:.5rem}
+.mpts li{display:flex;align-items:flex-start;gap:.75rem;font-size:.86rem;color:rgba(237,213,184,.7);font-weight:300;line-height:1.5}
+.mpts li::before{content:'→';color:var(--sand);flex-shrink:0}
+
+/* INTEGRATED PILLARS */
+.int-pillars{background:var(--buff);padding:5.5rem 4.5rem}
+.int-pillars>.intro>p{font-size:.95rem;line-height:1.75;color:#6a5040;font-weight:300;margin-top:.9rem;max-width:520px}
+.ip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3rem}
+.ip-card{background:#fff;border-radius:1.2rem;padding:1.7rem 1.3rem;border:1px solid rgba(107,45,14,.08);transition:all .3s;text-align:left}
+.ip-card:hover{transform:translateY(-4px);border-color:var(--clay);box-shadow:0 10px 28px rgba(107,45,14,.1)}
+.ip-icon{font-size:1.75rem;margin-bottom:.8rem;display:block}
+.ip-tag{font-size:.61rem;letter-spacing:.16em;text-transform:uppercase;color:var(--clay);font-weight:500;margin-bottom:.38rem;display:block}
+.ip-card h4{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:600;color:var(--terra);margin-bottom:.42rem}
+.ip-card p{font-size:.8rem;line-height:1.7;color:#6a5040;font-weight:300}
+
+/* ECO VILLAGE — Living Lab */
+.ecovillage{background:var(--green);padding:5.5rem 4.5rem;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.ecovillage h2{color:var(--parch);margin-bottom:1.1rem}
+.ecovillage p{font-size:.93rem;line-height:1.8;color:var(--mist);font-weight:300;margin-bottom:1.3rem}
+.ev-badge{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(197,214,180,.3);color:var(--mist);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding:.25rem .8rem;border-radius:2rem;margin-bottom:1.2rem}
+.ev-feats{display:flex;flex-direction:column;gap:.85rem}
+.ev-feat{display:flex;align-items:flex-start;gap:.9rem;background:rgba(255,255,255,.065);border-radius:.7rem;padding:.9rem 1.05rem}
+.ev-feat-icon{font-size:1.2rem;flex-shrink:0}
+.ev-feat h5{font-size:.86rem;font-weight:500;color:var(--parch);margin-bottom:.18rem}
+.ev-feat p{font-size:.77rem;color:rgba(197,214,180,.62);font-weight:300;margin:0}
+
+/* VALUES */
+.values{background:var(--linen);padding:5.5rem 4.5rem}
+.vals-hdr{text-align:center;margin-bottom:3rem}
+.vals-hdr p{font-size:.93rem;color:#6a5040;font-weight:300;margin-top:.65rem}
+.vals-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.vc{background:#fff;border-radius:1.2rem;padding:1.75rem;border-left:3px solid var(--clay);transition:border-color .2s,box-shadow .2s}
+.vc:hover{border-color:var(--terra);box-shadow:0 8px 24px rgba(107,45,14,.08)}
+.vc-icon{font-size:1.55rem;margin-bottom:.7rem;display:block}
+.vc h4{font-family:'Cormorant Garamond',serif;font-size:1.08rem;font-weight:600;color:var(--terra);margin-bottom:.48rem}
+.vc p{font-size:.8rem;line-height:1.7;color:#6a5040;font-weight:300}
+
+/* PROGRAMS */
+.programs{background:var(--parch);padding:5.5rem 4.5rem}
+.prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:2.8rem}
+.pc{border-radius:1.2rem;overflow:hidden;border:1px solid rgba(107,45,14,.08);background:#fff;transition:all .3s;cursor:pointer}
+.pc:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(107,45,14,.12)}
+.pc-top{height:125px;display:flex;align-items:center;justify-content:center}
+.pc-icon{font-size:3rem}
+.pt-t{background:linear-gradient(135deg,var(--terra),var(--rust))}
+.pt-g{background:linear-gradient(135deg,#1e3810,var(--green))}
+.pt-c{background:linear-gradient(135deg,#5a2510,var(--copper))}
+.pt-s{background:linear-gradient(135deg,#2a4018,var(--sage))}
+.pc-body{padding:1.3rem}
+.pc-tag{font-size:.61rem;letter-spacing:.16em;text-transform:uppercase;color:var(--clay);font-weight:500;margin-bottom:.38rem}
+.pc-body h4{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:600;color:var(--terra);margin-bottom:.4rem}
+.pc-body p{font-size:.8rem;line-height:1.65;color:#6a5040;font-weight:300}
+
+/* JOIN CTA */
+.joincta{background:var(--terra);padding:6rem 4.5rem;text-align:center;position:relative;overflow:hidden}
+.joincta::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(139,58,26,.45) 0%,transparent 68%)}
+.joincta>*{position:relative;z-index:1}
+.joincta h2{color:var(--parch);margin-bottom:1rem}
+.joincta p{font-size:.95rem;font-weight:300;color:rgba(237,213,184,.8);max-width:480px;margin:0 auto 2.6rem;line-height:1.75}
+.jbtns{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+.jb{padding:.85rem 1.75rem;border-radius:2rem;font-size:.81rem;font-weight:500;letter-spacing:.04em;border:1px solid transparent;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .2s;text-decoration:none;display:inline-block}
+.jb.p{background:var(--clay);color:#fff}.jb.p:hover{background:var(--copper)}
+.jb.o{border-color:rgba(212,149,106,.33);color:var(--buff);background:transparent}.jb.o:hover{border-color:var(--buff);color:var(--parch)}
+
+/* ══════════════ PAGE HERO ════════════ */
+.ph{background:var(--terra);padding:9rem 4.5rem 5.5rem;position:relative;overflow:hidden}
+.ph::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(to right,transparent,rgba(212,149,106,.2),transparent)}
+.ph-inner{max-width:660px}
+.ph h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,4.2vw,4.3rem);font-weight:300;line-height:1.1;color:var(--parch);margin-bottom:1.1rem}
+.ph h1 em{color:var(--sand);font-style:italic}
+.ph p{font-size:.97rem;line-height:1.82;color:rgba(237,213,184,.78);font-weight:300}
+
+/* ══════════════ IMPACT ═══════════════ */
+.feat-story{background:var(--parch);padding:5.5rem 4.5rem;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.fs-badge{display:inline-block;background:var(--rust);color:var(--buff);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding:.26rem .82rem;border-radius:2rem;margin-bottom:1rem}
+.feat-story p{font-size:.95rem;line-height:1.82;color:#5a4030;font-weight:300;margin-bottom:.9rem}
+.sg{background:var(--terra);border-radius:.9rem;padding:1.3rem 1.7rem;margin-top:1.3rem;display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.sg-i{text-align:center}
+.sg-n{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--sand);line-height:1}
+.sg-l{font-size:.7rem;color:var(--buff);font-weight:300;margin-top:.2rem}
+.sv{background:linear-gradient(135deg,var(--terra),var(--rust));border-radius:1.4rem;padding:2.8rem;display:flex;flex-direction:column;align-items:center;gap:.9rem;min-height:340px;justify-content:center;text-align:center}
+.sv-icon{font-size:4.2rem}
+.sv-cap{font-family:'Cormorant Garamond',serif;font-size:1.28rem;font-style:italic;color:var(--buff);line-height:1.4}
+.sv-sub{font-size:.73rem;color:rgba(212,149,106,.62);font-weight:300}
+.stories-sec{background:var(--linen);padding:5.5rem 4.5rem}
+.sg2{display:grid;grid-template-columns:repeat(3,1fr);gap:1.7rem;margin-top:2.8rem}
+.sc{background:#fff;border-radius:1.2rem;overflow:hidden;border:1px solid rgba(107,45,14,.08);transition:all .3s}
+.sc:hover{transform:translateY(-4px);box-shadow:0 14px 36px rgba(107,45,14,.1)}
+.sc-head{padding:1.7rem 1.7rem 0}
+.sc-icon{font-size:2.2rem;margin-bottom:.7rem;display:block}
+.sc-tag{font-size:.61rem;letter-spacing:.15em;text-transform:uppercase;color:var(--clay);font-weight:500}
+.sc h3{font-family:'Cormorant Garamond',serif;font-size:1.22rem;font-weight:600;color:var(--terra);margin:.42rem 0;line-height:1.3}
+.sc-body{padding:.85rem 1.7rem 1.7rem}
+.sc-body p{font-size:.81rem;line-height:1.67;color:#6a5040;font-weight:300;margin-bottom:.85rem}
+.sc-stat{background:var(--buff);border-radius:.55rem;padding:.72rem .95rem;display:flex;align-items:center;gap:.7rem}
+.sc-sn{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:400;color:var(--rust);line-height:1}
+.sc-sl{font-size:.71rem;color:#6a5040;font-weight:300}
+.biodiv{background:var(--terra);padding:5.5rem 4.5rem}
+.biodiv h2{color:var(--parch);margin-bottom:.45rem}
+.biodiv>.lead{font-size:.93rem;font-weight:300;color:rgba(237,213,184,.72);margin-bottom:2.6rem;max-width:540px;line-height:1.72}
+.sp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.spc{border:1px solid rgba(212,149,106,.13);border-radius:.9rem;padding:1.35rem 1.6rem;background:rgba(255,255,255,.038);transition:border-color .2s}
+.spc:hover{border-color:rgba(212,149,106,.26)}
+.sp-st{font-size:.59rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding:.18rem .68rem;border-radius:2rem;margin-bottom:.72rem;display:inline-block}
+.sp-cr{background:rgba(139,58,26,.4);color:#f8a878}
+.sp-en{background:rgba(196,105,58,.3);color:var(--sand)}
+.sp-ra{background:rgba(92,122,71,.3);color:var(--fern)}
+.spc h4{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:600;color:var(--parch);margin-bottom:.16rem}
+.spc .lat{font-size:.73rem;color:var(--clay);font-style:italic;margin-bottom:.5rem}
+.spc p{font-size:.76rem;color:rgba(237,213,184,.62);font-weight:300;line-height:1.55}
+.sp-ic{font-size:1.55rem;margin-bottom:.62rem;display:block}
+.tline-sec{background:var(--buff);padding:5.5rem 4.5rem}
+.tline{display:flex;flex-direction:column;max-width:740px;margin-top:2.5rem}
+.tl-i{display:grid;grid-template-columns:95px 1fr;position:relative}
+.tl-i::before{content:'';position:absolute;left:95px;top:0;bottom:0;width:1px;background:rgba(107,45,14,.2);transform:translateX(-50%)}
+.tl-yr{padding:1.3rem 1.3rem 1.3rem 0;text-align:right;font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:400;color:var(--rust);position:relative}
+.tl-yr::after{content:'';position:absolute;right:-7px;top:50%;width:12px;height:12px;background:var(--clay);border-radius:50%;transform:translateY(-50%);border:2.5px solid var(--buff);z-index:1}
+.tl-ct{padding:1rem 0 1rem 1.7rem}
+.tl-ct h4{font-family:'Cormorant Garamond',serif;font-size:1.12rem;font-weight:600;color:var(--terra);margin-bottom:.3rem}
+.tl-ct p{font-size:.81rem;color:#6a5040;font-weight:300;line-height:1.62}
+
+/* ══════════════ GET INVOLVED ═════════ */
+.ways-sec{background:var(--linen);padding:5.5rem 4.5rem}
+.ways-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.7rem;margin-top:2.7rem}
+.wc{background:#fff;border-radius:1.4rem;padding:2.2rem;border:1px solid rgba(107,45,14,.1);transition:all .3s;position:relative;overflow:hidden}
+.wc::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--clay);transition:all .2s}
+.wc:hover{box-shadow:0 14px 36px rgba(107,45,14,.1)}.wc:hover::before{height:5px;background:var(--terra)}
+.wc-icon{font-size:2.2rem;margin-bottom:.85rem;display:block}
+.wc h3{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:600;color:var(--terra);margin-bottom:.65rem}
+.wc>p{font-size:.86rem;line-height:1.77;color:#6a5040;font-weight:300;margin-bottom:1.2rem}
+.wc ul{list-style:none;display:flex;flex-direction:column;gap:.38rem;margin-bottom:1.3rem}
+.wc ul li{display:flex;align-items:flex-start;gap:.55rem;font-size:.81rem;color:#5a4030;font-weight:300;line-height:1.4}
+.wc ul li::before{content:'✓';color:var(--clay);font-weight:500;flex-shrink:0}
+.pd-sec{background:var(--buff);padding:5.5rem 4.5rem}
+.pd-card{background:#fff;border-radius:1.2rem;padding:2.2rem 2.7rem;display:grid;grid-template-columns:1fr 2.2fr;gap:2.6rem;align-items:start;border:1px solid rgba(107,45,14,.08);transition:box-shadow .2s;margin-bottom:1.6rem}
+.pd-card:hover{box-shadow:0 8px 24px rgba(107,45,14,.08)}
+.pd-ic{font-size:3rem;display:block;margin-bottom:.65rem}
+.pd-st{font-family:'Cormorant Garamond',serif;font-size:1.95rem;font-weight:300;color:var(--rust)}
+.pd-sl{font-size:.73rem;color:var(--clay);font-weight:400;margin-top:-.12rem}
+.pd-card h3{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:600;color:var(--terra);margin-bottom:.62rem}
+.pd-card p{font-size:.87rem;line-height:1.8;color:#6a5040;font-weight:300;margin-bottom:.88rem}
+.tags{display:flex;flex-wrap:wrap;gap:.42rem;margin-top:.38rem}
+.tag{background:rgba(107,45,14,.08);color:var(--rust);font-size:.68rem;padding:.2rem .7rem;border-radius:2rem;font-weight:500;letter-spacing:.04em}
+.part-sec{background:var(--terra);padding:5.5rem 4.5rem}
+.part-sec h2{color:var(--parch);margin-bottom:.75rem}
+.part-sec>p{font-size:.95rem;line-height:1.77;color:rgba(237,213,184,.73);font-weight:300;max-width:540px;margin-bottom:2.7rem}
+.pt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.ptc{border:1px solid rgba(212,149,106,.15);border-radius:1.2rem;padding:1.85rem;transition:border-color .2s;position:relative}
+.ptc.feat{border-color:var(--clay)}
+.ptc:hover{border-color:rgba(212,149,106,.28)}
+.t-badge{position:absolute;top:-.6rem;left:50%;transform:translateX(-50%);background:var(--clay);color:#fff;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:.17rem .82rem;border-radius:2rem;white-space:nowrap}
+.pt-ic{font-size:1.8rem;margin-bottom:.72rem;display:block}
+.ptc h3{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:600;color:var(--parch);margin-bottom:.52rem}
+.ptc p{font-size:.79rem;color:rgba(237,213,184,.68);font-weight:300;line-height:1.65;margin-bottom:.88rem}
+.ptc ul{list-style:none;display:flex;flex-direction:column;gap:.36rem}
+.ptc ul li{font-size:.76rem;color:rgba(237,213,184,.58);display:flex;gap:.52rem;font-weight:300}
+.ptc ul li::before{content:'→';color:var(--clay)}
+.contact-sec{background:var(--parch);padding:5.5rem 4.5rem;display:grid;grid-template-columns:1fr 1fr;gap:5rem}
+.cl p{font-size:.95rem;line-height:1.82;color:#5a4030;font-weight:300;margin-bottom:1.3rem}
+.cd{display:flex;flex-direction:column;gap:.85rem;margin-top:1.7rem}
+.ci{display:flex;align-items:flex-start;gap:.85rem}
+.ci-ico{font-size:1.15rem;flex-shrink:0}
+.ci h5{font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;color:var(--clay);font-weight:500}
+.ci p{font-size:.87rem;color:var(--terra);font-weight:300;margin:.17rem 0 0}
+.cf{background:#fff;border-radius:1.4rem;padding:2.2rem;border:1px solid rgba(107,45,14,.1)}
+.cf h3{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--terra);margin-bottom:1.3rem}
+.fg{margin-bottom:1rem}
+.fg label{font-size:.68rem;text-transform:uppercase;letter-spacing:.1em;color:var(--clay);font-weight:500;display:block;margin-bottom:.42rem}
+.fg input,.fg select,.fg textarea{width:100%;padding:.75rem .95rem;border:1px solid rgba(107,45,14,.17);border-radius:.55rem;font-family:'DM Sans',sans-serif;font-size:.85rem;color:var(--terra);background:var(--linen);outline:none;transition:border-color .2s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--clay)}
+.fg textarea{height:90px;resize:vertical}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+
+/* ══════════════ BLOG ═════════════════ */
+.bf{background:var(--parch);padding:5.5rem 4.5rem;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.btag{display:inline-block;background:var(--rust);color:var(--buff);font-size:.61rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding:.24rem .76rem;border-radius:2rem;margin-bottom:.85rem}
+.bf p{font-size:.95rem;line-height:1.82;color:#5a4030;font-weight:300;margin-bottom:1.3rem}
+.bm{font-size:.73rem;color:var(--clay);font-weight:400;margin-bottom:1rem}
+.bvis{background:linear-gradient(135deg,var(--terra),var(--rust));border-radius:1.4rem;height:340px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.85rem;text-align:center;padding:2rem}
+.bvis-ic{font-size:4.2rem}
+.bvis-cap{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--buff);line-height:1.4}
+.bg-sec{background:var(--linen);padding:5rem 4.5rem}
+.bcats{display:flex;gap:.52rem;margin-bottom:2.2rem;flex-wrap:wrap}
+.catb{font-size:.72rem;font-weight:500;letter-spacing:.06em;padding:.36rem 1rem;border-radius:2rem;border:1px solid rgba(107,45,14,.2);color:var(--rust);background:transparent;cursor:pointer;transition:all .2s;font-family:'DM Sans',sans-serif}
+.catb.act,.catb:hover{background:var(--terra);color:var(--parch);border-color:var(--terra)}
+.bg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.7rem}
+.bcard{background:#fff;border-radius:1.2rem;overflow:hidden;border:1px solid rgba(107,45,14,.08);transition:all .3s}
+.bcard:hover{transform:translateY(-4px);box-shadow:0 14px 36px rgba(107,45,14,.1)}
+.bc-top{height:115px;display:flex;align-items:center;justify-content:center}
+.bc-top-ic{font-size:2.9rem}
+.bc-t{background:linear-gradient(135deg,#3d1508,var(--rust))}
+.bc-g{background:linear-gradient(135deg,#1a3008,var(--green))}
+.bc-c{background:linear-gradient(135deg,#4a2010,var(--copper))}
+.bc-s{background:linear-gradient(135deg,#1a2d10,var(--sage))}
+.bc-sd{background:linear-gradient(135deg,#3a1a08,#8B5A2A)}
+.bc-f{background:linear-gradient(135deg,#152808,var(--green))}
+.bc-body{padding:1.3rem}
+.bc-body h3{font-family:'Cormorant Garamond',serif;font-size:1.12rem;font-weight:600;color:var(--terra);margin-bottom:.38rem;line-height:1.3}
+.bc-body p{font-size:.79rem;line-height:1.65;color:#6a5040;font-weight:300}
+.rm{font-size:.75rem;color:var(--rust);font-weight:500;text-decoration:none;display:inline-flex;align-items:center;gap:.28rem;margin-top:.7rem}
+.rm:hover{color:var(--terra)}
+.nl{background:var(--rust);padding:4.2rem;text-align:center}
+.nl h2{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--parch);margin-bottom:.7rem}
+.nl p{font-size:.93rem;color:var(--buff);font-weight:300;max-width:400px;margin:0 auto 1.7rem;line-height:1.7}
+.nl-f{display:flex;gap:.7rem;max-width:400px;margin:0 auto}
+.nl-f input{flex:1;padding:.8rem 1.1rem;border-radius:2rem;border:1px solid rgba(212,149,106,.25);background:rgba(255,255,255,.08);color:var(--parch);font-family:'DM Sans',sans-serif;font-size:.84rem;outline:none}
+.nl-f input::placeholder{color:rgba(212,149,106,.42)}
+
+/* ══════════════ FOOTER ═══════════════ */
+footer{background:#180902;padding:3.5rem 4.5rem 2rem}
+.ft{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2.6rem;margin-bottom:2.6rem}
+.fb-logo{font-family:'Cormorant Garamond',serif;font-size:1.28rem;font-weight:600;color:var(--parch);margin-bottom:.22rem}
+.fb-logo span{color:var(--clay);font-style:italic}
+.fb-sub{font-size:.69rem;color:var(--clay);margin-bottom:.85rem;letter-spacing:.04em}
+.fb p{font-size:.78rem;color:rgba(237,213,184,.38);font-weight:300;line-height:1.65}
+.fc h5{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);font-weight:500;margin-bottom:.85rem}
+.fc ul{list-style:none;display:flex;flex-direction:column;gap:.42rem}
+.fc ul li a{font-size:.78rem;color:rgba(237,213,184,.4);text-decoration:none;transition:color .2s;font-weight:300}
+.fc ul li a:hover{color:var(--buff)}
+.fb-bot{border-top:1px solid rgba(107,45,14,.18);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center}
+.fb-bot p{font-size:.69rem;color:rgba(237,213,184,.22)}
+.fb-belief{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.8rem;color:rgba(237,213,184,.3)}
+
+/* ── FADE IN ─ */
+.fi{opacity:0;transform:translateY(18px);animation:fadeIn .7s ease forwards}
+.fi.d1{animation-delay:.1s}.fi.d2{animation-delay:.25s}
+.fi.d3{animation-delay:.4s}.fi.d4{animation-delay:.55s}
+@keyframes fadeIn{to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body>
+
+<!-- ── NAVIGATION ── -->
+<nav>
+  <a href="#" class="nav-logo" onclick="showPage('home');return false">
+    <svg class="logo-svg" viewBox="0 0 32 32" fill="none">
+      <path d="M16 3C16 3,7 10.5,7 19C7 24.8 11 29.2 16 30.2C21 29.2 25 24.8 25 19C25 10.5 16 3 16 3Z" fill="#8B3A1A" opacity=".72"/>
+      <path d="M16 9C16 9,10 14.5,10 20C10 23.4 12.2 26.5 16 27.8" stroke="#C4693A" stroke-width="1.4" fill="none"/>
+      <path d="M16 14 Q19 16 16 19 Q13 16 16 14Z" fill="#C4693A" opacity=".85"/>
+    </svg>
+    <div>
+      <div class="logo-text">Aran <span>Mann</span></div>
+      <div class="logo-sub">Foundation</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage('home');return false" id="nav-home" class="active">Home</a></li>
+    <li><a href="#" onclick="showPage('impact');return false" id="nav-impact">Our Work</a></li>
+    <li><a href="#" onclick="showPage('involve');return false" id="nav-involve">Get Involved</a></li>
+    <li><a href="#" onclick="showPage('blog');return false" id="nav-blog">Stories</a></li>
+  </ul>
+  <button class="nav-cta" onclick="showPage('involve')">Support Us</button>
+</nav>
+
+<!-- ══════════ HOME ══════════ -->
+<div class="page active" id="page-home">
+
+  <section class="hero">
+    <div class="hero-l">
+      <div class="hero-eyebrow fi">Kalvarayan Hills · Salem District · Tamil Nadu</div>
+      <h1 class="fi d1">Ancestral Heritage.<br>Resilient Families.<br><em>A Protected Future.</em></h1>
+      <p class="hero-sub fi d2">Aran Mann Foundation empowers highland communities through integrated health, education, and sustainable livelihoods — fostering dignity and self-reliance in the sacred Kalvarayan Hills.</p>
+      <div class="hero-btns fi d3">
+        <button class="bc" onclick="showPage('impact')">Our Integrated Work →</button>
+        <button class="bo lt" onclick="showPage('involve')">Get Involved</button>
+      </div>
+    </div>
+    <div class="hero-r fi d2">
+      <div class="hero-card">
+        <div class="hc-label">The Integrated Model</div>
+        <div class="hc-pillars">
+          <div class="hc-pill"><span class="hc-pill-icon">🌿</span><div><div class="hc-pill-name">Environment</div><div class="hc-pill-desc">Ecological restoration & biodiversity</div></div></div>
+          <div class="hc-pill"><span class="hc-pill-icon">💚</span><div><div class="hc-pill-name">Health & Wellbeing</div><div class="hc-pill-desc">Nutrition, hygiene & holistic care</div></div></div>
+          <div class="hc-pill"><span class="hc-pill-icon">📚</span><div><div class="hc-pill-name">Education</div><div class="hc-pill-desc">Nature-rooted, hands-on learning</div></div></div>
+          <div class="hc-pill"><span class="hc-pill-icon">🌾</span><div><div class="hc-pill-name">Livelihoods</div><div class="hc-pill-desc">Sustainable & dignified income</div></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll"><span>Scroll</span><div class="scroll-l"></div></div>
+  </section>
+
+  <section class="nums">
+    <div class="nb"><div class="nb-big">500<span>+</span></div><div class="nb-label">Students supported through our education programs</div></div>
+    <div class="nb"><div class="nb-big">20<span>+</span></div><div class="nb-label">Villages engaged across Kalvarayan Hills</div></div>
+    <div class="nb"><div class="nb-big">84</div><div class="nb-label">Native species in our living nursery</div></div>
+    <div class="nb"><div class="nb-big">5</div><div class="nb-label">Schools with active Eco-Warriors programs</div></div>
+  </section>
+
+  <section class="about">
+    <div>
+      <div class="stag">Who We Are</div>
+      <h2 class="s">Not just an NGO —<br>an <em>Integrated Movement</em></h2>
+      <p style="margin-top:1.1rem">Aran Mann Foundation is a grassroots environmental organisation rooted in the Kalvarayan Hills of Salem District. We believe in addressing the <strong style="color:var(--terra)">interconnected challenges</strong> of environment, livelihood, health, and education together — never in isolation.</p>
+      <p>As the social ventricle of Nannilam Eco Village, we bridge traditional wisdom with modern sustainability. We are nurturing a new generation of <strong style="color:var(--terra)">Eco-Warriors</strong> — young leaders who carry both ecological literacy and community responsibility.</p>
+      <p>Conservation succeeds only when communities become custodians of nature.</p>
+      <div style="display:flex;gap:.9rem;margin-top:1.6rem;flex-wrap:wrap">
+        <button class="bc" onclick="showPage('impact')">Our Work →</button>
+        <button class="bo" onclick="showPage('involve')">Join the Movement</button>
+      </div>
+    </div>
+    <div class="about-r">
+      <div class="scard"><div class="scard-n">500<span style="font-size:1.1rem">+</span></div><div class="scard-l">Students supported across Kalvarayan Hills schools and communities</div></div>
+      <div class="scard"><div class="scard-n">20<span style="font-size:1.1rem">+</span></div><div class="scard-l">Villages engaged through integrated programs spanning environment, health & livelihoods</div></div>
+      <div class="qbox"><p>"Ecological restoration is not just planting trees, but rebuilding relationships with soil, species, and society."</p></div>
+    </div>
+  </section>
+
+  <section class="integrated">
+    <div class="stag lt">Vision & Mission</div>
+    <h2 class="s lk" style="color:var(--parch)">The North Star & the <em>Daily Work</em></h2>
+    <div class="int-grid">
+      <div class="int-block">
+        <span class="int-icon">🌿</span>
+        <div class="stag lt" style="margin-bottom:.6rem">Our Vision — The North Star</div>
+        <h3>A Thriving Kalvarayan Ecosystem</h3>
+        <p>To cultivate a thriving Kalvarayan ecosystem where <strong style="color:var(--sand)">ancestral heritage</strong>, resilient families, and a protected natural environment coexist in harmony.</p>
+        <p style="font-size:.82rem;color:rgba(237,213,184,.55);font-style:italic">"Ancestral Heritage" signals to government bodies and partners that we respect local indigenous culture while driving modern, evidence-based sustainability.</p>
+      </div>
+      <div class="int-block">
+        <span class="int-icon">🌱</span>
+        <div class="stag lt" style="margin-bottom:.6rem">Our Mission — The Daily Work</div>
+        <h3>Integrated Community Empowerment</h3>
+        <p>Aran Mann Foundation empowers highland communities through integrated health, education, and sustainable livelihoods, fostering <strong style="color:var(--sand)">dignity and self-reliance</strong>.</p>
+        <p>We bridge traditional wisdom with modern sustainability, nurturing a new generation of <strong style="color:var(--sand)">Eco-Warriors</strong> and building strategic partnerships that prioritize both land health and community progress.</p>
+        <ul class="mpts">
+          <li>Restore land, water, and native biodiversity</li>
+          <li>Strengthen families through women's leadership & child development</li>
+          <li>Enable hands-on, experiential ecological education</li>
+          <li>Build strategic partnerships with institutions & government</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="int-pillars">
+    <div class="intro">
+      <div class="stag">The Integrated Model</div>
+      <h2 class="s">We Work on Four <em>Interconnected Challenges</em></h2>
+      <p>We never address one challenge in isolation. Environment, health, education, and livelihoods are one ecosystem. That is what makes Aran Mann different.</p>
+    </div>
+    <div class="ip-grid">
+      <div class="ip-card"><span class="ip-tag">Pillar 01</span><span class="ip-icon">🌳</span><h4>Environment</h4><p>Restoring forests, conserving 84+ native species, and nurturing the ecological heritage of the Kalvarayan Hills.</p></div>
+      <div class="ip-card"><span class="ip-tag">Pillar 02</span><span class="ip-icon">💚</span><h4>Health & Wellbeing</h4><p>We harmonize nutrition, hygiene, and nature — recognizing human health and environmental care as one and the same.</p></div>
+      <div class="ip-card"><span class="ip-tag">Pillar 03</span><span class="ip-icon">📚</span><h4>Education</h4><p>Moving beyond classrooms to foster environmental responsibility through hands-on, experiential learning for Eco-Warriors.</p></div>
+      <div class="ip-card"><span class="ip-tag">Pillar 04</span><span class="ip-icon">🌾</span><h4>Livelihoods</h4><p>Creating sustainable income through skill development, local enterprise, and regenerative agri-livelihoods.</p></div>
+    </div>
+  </section>
+
+  <section class="ecovillage">
+    <div>
+      <span class="ev-badge">Flagship Initiative</span>
+      <div class="stag gn">Nannilam Eco Village — Living Lab</div>
+      <h2 class="s lk">Our Demonstration <em>Centre for Change</em></h2>
+      <p>Nannilam Eco Village is our flagship initiative and <strong style="color:var(--mist)">demonstration centre</strong> — a living laboratory where traditional knowledge meets modern ecology. Every practice developed here can be replicated across the region.</p>
+      <p>It is a hub for food forests, water conservation, community training, and natural construction — proof that a better way of living is already possible.</p>
+      <div style="display:flex;gap:.9rem;flex-wrap:wrap">
+        <button class="bc" onclick="showPage('involve')">Visit the Eco Village</button>
+        <button class="bo gn" onclick="showPage('impact')">See Our Impact</button>
+      </div>
+    </div>
+    <div class="ev-feats">
+      <div class="ev-feat"><span class="ev-feat-icon">🌾</span><div><h5>Food Forests & Regenerative Farming</h5><p>Traditional agriculture revived with ecological sensitivity and community ownership</p></div></div>
+      <div class="ev-feat"><span class="ev-feat-icon">💧</span><div><h5>Water Conservation Systems</h5><p>Watershed restoration and community-managed water conservation practices</p></div></div>
+      <div class="ev-feat"><span class="ev-feat-icon">🌿</span><div><h5>Native Species Nursery</h5><p>84 native species raised from seed and replanted into Kalvarayan's forests</p></div></div>
+      <div class="ev-feat"><span class="ev-feat-icon">🏡</span><div><h5>Community Training Hub</h5><p>Spaces for learning, gathering, and demonstrating sustainable living practices</p></div></div>
+    </div>
+  </section>
+
+  <section class="values">
+    <div class="vals-hdr">
+      <div class="stag c">The Aran Mann Way</div>
+      <h2 class="s">Our Core <em>Values</em></h2>
+      <p>Five non-negotiable principles that guide every action of the Foundation</p>
+    </div>
+    <div class="vals-grid">
+      <div class="vc"><span class="vc-icon">🌳</span><h4>Stewardship (Aranmann)</h4><p>We act as guardians of the earth, protecting biodiversity and ecological heritage with absolute integrity.</p></div>
+      <div class="vc"><span class="vc-icon">🤝</span><h4>Community Resilience</h4><p>Lasting change starts at home — we empower local families through women's leadership and child development.</p></div>
+      <div class="vc"><span class="vc-icon">📚</span><h4>Nature-Rooted Education</h4><p>We move beyond the classroom to foster environmental responsibility through hands-on, experiential learning.</p></div>
+      <div class="vc"><span class="vc-icon">🧘</span><h4>Holistic Wellbeing</h4><p>Human health and environmental care are one and the same — we harmonize nutrition, hygiene, and nature.</p></div>
+      <div class="vc"><span class="vc-icon">🌐</span><h4>Collective Synergy</h4><p>We do not work in isolation. We collaborate with institutions, government, and community for meaningful, scaled change.</p></div>
+      <div class="vc" style="border-left-color:var(--green)"><span class="vc-icon">⚔️</span><h4>The Eco-Warrior Identity</h4><p>Every educational program we run builds toward this: a generation of young people who are both ecologically literate and community leaders.</p></div>
+    </div>
+  </section>
+
+  <section class="programs">
+    <div class="stag">Our Programs</div>
+    <h2 class="s">Real Work. <em>Measurable Impact.</em></h2>
+    <div class="prog-grid">
+      <div class="pc" onclick="showPage('impact')"><div class="pc-top pt-g"><span class="pc-icon">🌱</span></div><div class="pc-body"><div class="pc-tag">Conservation</div><h4>Native Tree Nursery</h4><p>84 native species raised from seed, returned to the forests of Kalvarayan Hills. A living seed bank for the region's botanical heritage.</p></div></div>
+      <div class="pc" onclick="showPage('impact')"><div class="pc-top pt-t"><span class="pc-icon">⚔️</span></div><div class="pc-body"><div class="pc-tag">Education</div><h4>Eco-Warriors Program</h4><p>500+ students across 5 schools and 20+ villages — building young leaders with ecological literacy and community responsibility.</p></div></div>
+      <div class="pc" onclick="showPage('impact')"><div class="pc-top pt-c"><span class="pc-icon">🧺</span></div><div class="pc-body"><div class="pc-tag">Livelihoods</div><h4>Lantana Skill Training</h4><p>15 women from 3 hamlets transform invasive Lantana into handcrafted eco-products — environmental restoration meets dignified income.</p></div></div>
+      <div class="pc" onclick="showPage('impact')"><div class="pc-top pt-s"><span class="pc-icon">🏡</span></div><div class="pc-body"><div class="pc-tag">Flagship</div><h4>Eco Village — Living Lab</h4><p>Our demonstration centre for food forests, water conservation, natural construction, and sustainable community training.</p></div></div>
+    </div>
+  </section>
+
+  <section class="joincta">
+    <div class="stag c lt" style="justify-content:center">Join the Journey</div>
+    <h2 class="s lk" style="color:var(--parch);margin:.7rem auto 1rem">Be Part of the<br><em>Integrated Movement</em></h2>
+    <p>Whether you are a learner, volunteer, institution, or supporter — there is a meaningful way for you to walk with us towards a regenerative and equitable Kalvarayan Hills.</p>
+    <div class="jbtns">
+      <button class="jb p" onclick="showPage('involve')">Volunteer With Us</button>
+      <button class="jb o" onclick="showPage('involve')">Partner With Us</button>
+      <button class="jb o" onclick="showPage('involve')">Support Our Work</button>
+      <button class="jb o" onclick="showPage('involve')">Visit Eco Village</button>
+    </div>
+  </section>
+
+</div><!-- /home -->
+
+<!-- ══════════ OUR WORK ══════════ -->
+<div class="page" id="page-impact">
+  <section class="ph">
+    <div class="ph-inner">
+      <div class="stag lt">Measurable Impact</div>
+      <h1>Where <em>Integrated Action</em><br>Becomes Real Change</h1>
+      <p>Every initiative of Aran Mann Foundation addresses environment, health, education, and livelihoods together. These are not isolated programs — they are one interconnected response to the Kalvarayan Hills communities' needs.</p>
+    </div>
+  </section>
+
+  <section class="feat-story">
+    <div>
+      <span class="fs-badge">⭐ Featured Story</span>
+      <div class="stag">Livelihoods + Environment</div>
+      <h2 class="s">Lantana: From Ecological <em>Threat to Livelihood</em></h2>
+      <p>Lantana camara — an aggressive invasive plant — was suffocating the forests of Kalvarayan Hills for decades, crowding out native species and destroying wildlife habitat.</p>
+      <p>Aran Mann Foundation's integrated response: train 15 women from 3 hamlets (Keeraikadai, Nadupattai, Aruna) to harvest, process, and weave Lantana into beautiful handcrafted products — baskets, furniture, and home furnishings.</p>
+      <p>The result: 60+ eco-products, first independent income for women, visible reduction in invasive cover, and native forest beginning to regenerate. This is what the integrated model looks like in practice.</p>
+      <div class="sg">
+        <div class="sg-i"><div class="sg-n">15</div><div class="sg-l">Women trained across 3 hamlets</div></div>
+        <div class="sg-i"><div class="sg-n">60+</div><div class="sg-l">Eco-products created</div></div>
+        <div class="sg-i"><div class="sg-n">3</div><div class="sg-l">Villages involved</div></div>
+        <div class="sg-i"><div class="sg-n">2-in-1</div><div class="sg-l">Ecological + livelihood impact</div></div>
+      </div>
+    </div>
+    <div class="sv">
+      <span class="sv-icon">🧺</span>
+      <span class="sv-cap">"We turned what was choking our forests into something beautiful — and our own livelihood."</span>
+      <span class="sv-sub">— Lantana Artisan, Keeraikadai Village</span>
+    </div>
+  </section>
+
+  <section class="stories-sec">
+    <div class="stag">All Programs</div>
+    <h2 class="s">The <em>Integrated Programs</em> in Action</h2>
+    <div class="sg2">
+      <div class="sc"><div class="sc-head"><span class="sc-icon">🌱</span><div class="sc-tag">Conservation</div><h3>Native Tree Nursery — A Living Seed Bank</h3></div><div class="sc-body"><p>Running continuously for 2+ years, the Aran Mann nursery is preserving the plant wealth of the Kalvarayan Hills — seed collection, sapling-raising, and reforestation back into native habitats.</p><div class="sc-stat"><div class="sc-sn">84</div><div class="sc-sl">Native species including rare Kadukkai and critically endangered Hildegardia populifolia</div></div></div></div>
+      <div class="sc"><div class="sc-head"><span class="sc-icon">⚔️</span><div class="sc-tag">Education</div><h3>Eco-Warriors — Building Youth Leadership</h3></div><div class="sc-body"><p>The Eco-Warriors program is Aran Mann's unique branding for youth leadership. 500+ students across 5 schools learn ecology through butterfly bingo, bird identification, guided nature walks, and hands-on conservation activities.</p><div class="sc-stat"><div class="sc-sn">500+</div><div class="sc-sl">Students supported — 5 schools, 20+ villages engaged</div></div></div></div>
+      <div class="sc"><div class="sc-head"><span class="sc-icon">🌳</span><div class="sc-tag">Education</div><h3>Tree Buddies — Personal Connection with Nature</h3></div><div class="sc-body"><p>Each student plants and nurtures one native sapling as their personal responsibility — building emotional bonds with nature, empathy for the forest, and a long-term conservation ethic.</p><div class="sc-stat"><div class="sc-sn">100+</div><div class="sc-sl">Native saplings planted and nurtured across school campuses</div></div></div></div>
+      <div class="sc"><div class="sc-head"><span class="sc-icon">🧹</span><div class="sc-tag">Community Action</div><h3>Forest Clean-Up — Collective Synergy</h3></div><div class="sc-body"><p>In partnership with the Tamil Nadu Forest Department and Kuyili NGO, Aran Mann led a forest clean-up with AKT Engineering College — demonstrating the "Collective Synergy" value in action.</p><div class="sc-stat"><div class="sc-sn">100+</div><div class="sc-sl">Students participated in the Kalvarayan Hills forest clean-up drive</div></div></div></div>
+      <div class="sc"><div class="sc-head"><span class="sc-icon">⛺</span><div class="sc-tag">Experiential Learning</div><h3>Children's Eco-Camp — Three Days in the Forest</h3></div><div class="sc-body"><p>A 3-day immersive nature camp for local children — nature walks, bird-watching, sapling planting, and forest observation. Moving education beyond the classroom, as our values demand.</p><div class="sc-stat"><div class="sc-sn">3</div><div class="sc-sl">Days of immersive, nature-rooted experiential learning in the hills</div></div></div></div>
+      <div class="sc"><div class="sc-head"><span class="sc-icon">💧</span><div class="sc-tag">Health + Environment</div><h3>Meendum Manjappai — Sustainable Consumption</h3></div><div class="sc-body"><p>Partnering with Vivekananda Women's College, Aran Mann launched the "Return of the Yellow Bag" — linking environmental health with community health by reducing single-use plastic consumption.</p><div class="sc-stat"><div class="sc-sn">1</div><div class="sc-sl">Simple integrated idea with powerful ripple across community health habits</div></div></div></div>
+    </div>
+  </section>
+
+  <section class="biodiv">
+    <div class="stag lt">Why This Place Matters</div>
+    <h2 class="s lk" style="color:var(--parch)">The Kalvarayan Hills: An <em>Ecologically Critical</em> Landscape</h2>
+    <p class="lead">Rising from 2,700 to 4,000 feet above sea level in Northern Tamil Nadu, the Kalvarayan Hills harbour tropical dry deciduous and evergreen forests — home to rare and endangered species found almost nowhere else, and to the Malayali tribal community whose indigenous knowledge is central to our work.</p>
+    <div class="sp-grid">
+      <div class="spc"><span class="sp-ic">🌸</span><span class="sp-st sp-cr">Critically Endangered</span><h4>Hildegardia populifolia</h4><div class="lat">Sterculiaceae family</div><p>A critically endangered tree species found only in these dry deciduous forests — actively protected and propagated in the Aran Mann native nursery.</p></div>
+      <div class="spc"><span class="sp-ic">🐀</span><span class="sp-st sp-ra">Rare Species</span><h4>Elvira Rat</h4><div class="lat">Cremnomys elvira</div><p>A rare rodent species endemic to the Eastern Ghats, documented in the Kalvarayan Hill region — a reminder of this landscape's unique ecological value.</p></div>
+      <div class="spc"><span class="sp-ic">🐦</span><span class="sp-st sp-en">Endangered Bird</span><h4>Yellow-throated Bulbul</h4><div class="lat">Pycnonotus xantholaemus</div><p>An endangered bird endemic to the Eastern Ghats scrub forests, whose presence here makes every tree saved critically important.</p></div>
+      <div class="spc"><span class="sp-ic">🌿</span><span class="sp-st sp-ra">Heritage Tree</span><h4>Kadukkai</h4><div class="lat">Terminalia chebula</div><p>A sacred medicinal tree used in Ayurveda for millennia — actively propagated in the Aran Mann nursery and replanted in native forest habitats.</p></div>
+      <div class="spc"><span class="sp-ic">🌳</span><span class="sp-st sp-ra">Native Species</span><h4>Veeran</h4><div class="lat">Drypetes sepiaria</div><p>A native tree of the Kalvarayan dry forests, increasingly rare due to deforestation — prioritised for seed collection and replanting by our community team.</p></div>
+      <div class="spc"><span class="sp-ic">🦋</span><span class="sp-st sp-ra">Documented</span><h4>20+ Butterfly Species</h4><div class="lat">Nannilam Eco Village area</div><p>Eco-Warriors students learn to identify 20 butterfly species in the Eco Village area — from Crimson Rose to Blue Mormon — all documented locally by youth.</p></div>
+    </div>
+  </section>
+
+  <section class="tline-sec">
+    <div class="stag">Our Journey</div>
+    <h2 class="s">A Growing <em>Timeline of Change</em></h2>
+    <div class="tline">
+      <div class="tl-i"><div class="tl-yr">2022</div><div class="tl-ct"><h4>Native Nursery Established</h4><p>Seed collection begins in the wild. 84 native species raised and replanted into Kalvarayan's forests. The living seed bank is born.</p></div></div>
+      <div class="tl-i"><div class="tl-yr">2023</div><div class="tl-ct"><h4>Eco-Warriors Program Launched</h4><p>Environmental education across 5 schools — butterfly bingo, guided nature walks, ecology sessions. 500+ students reached across 20+ villages.</p></div></div>
+      <div class="tl-i"><div class="tl-yr">2023</div><div class="tl-ct"><h4>Lantana Women's Collective Formed</h4><p>15 women from 3 hamlets trained to transform invasive Lantana into handcrafted eco-products — the integrated model's first major livelihood success.</p></div></div>
+      <div class="tl-i"><div class="tl-yr">2024</div><div class="tl-ct"><h4>Tree Buddies & Forest Clean-Up</h4><p>100+ saplings planted by students. Forest clean-up with Tamil Nadu Forest Department and AKT Engineering College — Collective Synergy in action.</p></div></div>
+      <div class="tl-i"><div class="tl-yr">2024</div><div class="tl-ct"><h4>Eco Village — Demonstration Centre Grows</h4><p>Nannilam Eco Village established as the flagship Living Lab. Food forests, water conservation, and natural building practices developed and documented.</p></div></div>
+      <div class="tl-i"><div class="tl-yr">2025→</div><div class="tl-ct"><h4>Scaling the Integrated Model</h4><p>Expanding the nursery, growing the Women's Eco Enterprise, deepening institutional partnerships, and building the next phase of the Eco Village demonstration model.</p></div></div>
+    </div>
+  </section>
+</div><!-- /impact -->
+
+<!-- ══════════ GET INVOLVED ══════════ -->
+<div class="page" id="page-involve">
+  <section class="ph">
+    <div class="ph-inner">
+      <div class="stag lt">Your Role in the Story</div>
+      <h1>Many Ways to <em>Walk With Us</em></h1>
+      <p>We do not work in isolation — that is one of our core values. Every person, institution, and organisation that joins this work contributes to the integrated regeneration of the Kalvarayan Hills.</p>
+    </div>
+  </section>
+
+  <section class="ways-sec">
+    <div class="stag">How You Can Help</div>
+    <h2 class="s">Four Paths Into the <em>Movement</em></h2>
+    <div class="ways-grid">
+      <div class="wc"><span class="wc-icon">🌿</span><h3>Volunteer With Us</h3><p>Come to the Kalvarayan Hills, get your hands in the soil, and learn from the community. Volunteers are the heartbeat of everything we do in the field.</p><ul><li>Weekend and week-long volunteering programs</li><li>Nursery management and reforestation fieldwork</li><li>Eco-Warriors school program facilitation</li><li>Documentation, photography, and storytelling</li><li>Research and ecological field surveys</li></ul><button class="bc" onclick="document.getElementById('cs').scrollIntoView({behavior:'smooth'})">Apply to Volunteer</button></div>
+      <div class="wc"><span class="wc-icon">🏛️</span><h3>Institutional Partner</h3><p>Colleges, CSR departments, government bodies — we welcome institutional partnerships that bring expertise, policy access, and strategic networks to amplify our integrated model.</p><ul><li>CSR partnerships for conservation and education</li><li>University field research collaborations</li><li>School twinning with Eco-Warriors program</li><li>Government scheme convergence support</li><li>Technical training and capacity building</li></ul><button class="bc" onclick="document.getElementById('cs').scrollIntoView({behavior:'smooth'})">Explore Partnership</button></div>
+      <div class="wc"><span class="wc-icon">💚</span><h3>Support Our Work</h3><p>Your contribution directly funds the nursery, women's training, school programs, and the infrastructure that makes the Eco Village a demonstration centre.</p><ul><li>Sponsor a native tree — from ₹150 per sapling</li><li>Fund one Eco-Warriors school workshop</li><li>Support the Women's Eco Enterprise</li><li>Contribute to Eco Village infrastructure</li><li>One-time or recurring donation options</li></ul><button class="bc" onclick="document.getElementById('cs').scrollIntoView({behavior:'smooth'})">Donate Now</button></div>
+      <div class="wc"><span class="wc-icon">🏕️</span><h3>Visit the Eco Village</h3><p>Experience the living demonstration centre in person. Students, researchers, and organisations are welcome to visit, learn, and carry the model forward.</p><ul><li>Guided nature walks and bird-watching trails</li><li>Native plant and food forest tours</li><li>Overnight immersive eco-learning stays</li><li>School and college field visits</li><li>Workshops in natural building and permaculture</li></ul><button class="bc" onclick="document.getElementById('cs').scrollIntoView({behavior:'smooth'})">Plan Your Visit</button></div>
+    </div>
+  </section>
+
+  <section class="pd-sec">
+    <div class="stag">Programs in Detail</div>
+    <h2 class="s" style="margin-bottom:2.3rem">Every Program is an <em>Integrated System</em></h2>
+    <div class="pd-card"><div><span class="pd-ic">🌱</span><div class="pd-st">84</div><div class="pd-sl">Native species</div></div><div><h3>Native Tree Nursery</h3><p>Running continuously for 2+ years, the Aran Mann nursery is a living seed bank for Kalvarayan's botanical heritage. From seed collection in the wild to careful germination, sapling-raising, and plantation back into native habitats — every step done with local community members as full partners.</p><p>Focus species: critically endangered Hildegardia populifolia, medicinal Kadukkai (Terminalia chebula), and the forest-edge Veeran (Drypetes sepiaria).</p><div class="tags"><span class="tag">Conservation</span><span class="tag">Native Species</span><span class="tag">Reforestation</span><span class="tag">Community-led</span></div></div></div>
+    <div class="pd-card"><div><span class="pd-ic">⚔️</span><div class="pd-st">500+</div><div class="pd-sl">Students</div></div><div><h3>Eco-Warriors Education Program</h3><p>Implemented across 5 schools — Prapavathi, Govt Middle School Eluthur, Ganadeepam, Seva School Pulavapadi, and Vethaloga Vidhyaliya — the Eco-Warriors program builds environmental leadership through classroom sessions, hands-on nature activities, butterfly bingo, bird identification, and guided forest walks.</p><p>Every educational program points back to the Eco-Warrior identity: young people who are ecologically literate, community responsible, and empowered to lead local conservation.</p><div class="tags"><span class="tag">Youth Leadership</span><span class="tag">Biodiversity</span><span class="tag">5 Schools</span><span class="tag">20+ Villages</span></div></div></div>
+    <div class="pd-card"><div><span class="pd-ic">🧺</span><div class="pd-st">60+</div><div class="pd-sl">Products created</div></div><div><h3>Lantana Women's Livelihood Program</h3><p>15 women from Keeraikadai, Nadupattai, and Aruna hamlets were trained in harvesting, processing, and crafting Lantana camara stems — the invasive plant that was destroying native habitat — into marketable handcrafted products. Training included branding and pricing strategies alongside craft skills.</p><p>This is the integrated model at its clearest: one intervention that simultaneously addresses invasive species management, women's economic empowerment, and community health through income dignity.</p><div class="tags"><span class="tag">Women's Empowerment</span><span class="tag">Invasive Species</span><span class="tag">Integrated Impact</span><span class="tag">3 Hamlets</span></div></div></div>
+  </section>
+
+  <section class="part-sec">
+    <div class="stag lt">Partnership Models</div>
+    <h2 class="s lk" style="color:var(--parch)">Partner in a Way That <em>Works for You</em></h2>
+    <p>Whether you're an individual, a college, a CSR department, or a government body — there is a meaningful form of partnership available within the Aran Mann ecosystem.</p>
+    <div class="pt-grid">
+      <div class="ptc"><span class="pt-ic">🌱</span><h3>Seedling Partner</h3><p>For individuals and small groups wanting a direct, tangible contribution to the Kalvarayan Hills communities and land.</p><ul><li>Sponsor 10+ native saplings</li><li>Fund one Eco-Warriors workshop</li><li>Receive impact updates and reports</li><li>Named recognition on our website</li></ul></div>
+      <div class="ptc feat"><div class="t-badge">Most Impactful</div><span class="pt-ic">🌳</span><h3>Forest Partner</h3><p>For organisations and CSR programs seeking measurable ecological and social outcomes aligned with an authentic grassroots initiative.</p><ul><li>Sponsor a complete program cycle</li><li>Joint branding and co-visibility</li><li>Field visit for your team or students</li><li>Annual impact report with verified data</li><li>Co-develop new integrated initiatives</li></ul></div>
+      <div class="ptc"><span class="pt-ic">🌍</span><h3>Institutional Partner</h3><p>For universities, research institutions, government bodies, and mission-aligned foundations seeking long-term integrated collaboration.</p><ul><li>Multi-year collaboration agreement</li><li>Joint research and documentation</li><li>Policy advocacy and scheme convergence</li><li>Curriculum development support</li><li>Governance and advisory involvement</li></ul></div>
+    </div>
+  </section>
+
+  <section class="contact-sec" id="cs">
+    <div class="cl">
+      <div class="stag">Reach Out</div>
+      <h2 class="s">Let's Start a <em>Conversation</em></h2>
+      <p>We are a small, responsive team and we read every message personally. Whether you have a question, a proposal, or simply a desire to connect — we'd love to hear from you.</p>
+      <div class="cd">
+        <div class="ci"><span class="ci-ico">🏢</span><div><h5>Registered Office</h5><p>4-1863, Kallupatti Road<br>Salem, Tamil Nadu – 636 138</p></div></div>
+        <div class="ci"><span class="ci-ico">📍</span><div><h5>Field Office</h5><p>Keeraikadai Bus Stop, Karumandurai<br>Kalvarayan Hills, Salem District, Tamil Nadu</p></div></div>
+        <div class="ci"><span class="ci-ico">✉️</span><div><h5>Official Email</h5><p>info@aranmannfoundation.org</p></div></div>
+        <div class="ci"><span class="ci-ico">📞</span><div><h5>Phone</h5><p>77082 12999</p></div></div>
+        <div class="ci"><span class="ci-ico">🌐</span><div><h5>Parent Initiative</h5><p>nannilamecovillage.com</p></div></div>
+      </div>
+    </div>
+    <div class="cf">
+      <h3>Send Us a Message</h3>
+      <div class="fr"><div class="fg"><label>First Name</label><input type="text" placeholder="Your name"></div><div class="fg"><label>Last Name</label><input type="text" placeholder="Last name"></div></div>
+      <div class="fg"><label>Official Email</label><input type="email" placeholder="your@email.com"></div>
+      <div class="fg"><label>Organisation / Institution</label><input type="text" placeholder="Your college, company, or NGO"></div>
+      <div class="fg"><label>How would you like to help?</label><select><option>Volunteer</option><option>Institutional Partner / CSR</option><option>Government Collaboration</option><option>Donate / Support</option><option>Visit Eco Village</option><option>Research / Field Study</option><option>Media / Press</option><option>Just want to connect</option></select></div>
+      <div class="fg"><label>Message</label><textarea placeholder="Tell us about yourself and how you'd like to be involved..."></textarea></div>
+      <button class="bc" style="width:100%;text-align:center" onclick="alert('Thank you! We will respond to info@aranmannfoundation.org shortly.')">Send Message →</button>
+    </div>
+  </section>
+</div><!-- /involve -->
+
+<!-- ══════════ STORIES / BLOG ══════════ -->
+<div class="page" id="page-blog">
+  <section class="ph">
+    <div class="ph-inner">
+      <div class="stag lt">Notes from the Hills</div>
+      <h1>Stories, Reflections &<br><em>Field Dispatches</em></h1>
+      <p>From seasonal forest observations to reflections on community-led conservation — the Aran Mann team thinks out loud about the land, the integrated work, and the future we're growing together.</p>
+    </div>
+  </section>
+
+  <section class="bf">
+    <div>
+      <span class="btag">🌿 Integrated Model</span>
+      <div class="stag">Latest Story</div>
+      <h2 class="s">Why "Integrated" Is Not Just a Word — <em>It's a Way of Working</em></h2>
+      <div class="bm">By the Aran Mann Foundation team · 2025 · 6 min read</div>
+      <p>Most NGOs pick one thing: plant trees, or educate children, or support women's livelihoods. We've learned that in the Kalvarayan Hills, these challenges are inseparable. When a forest is degraded, families lose income. When families lose income, children drop out. When children drop out, the next generation loses the knowledge of how to care for the land.</p>
+      <p>The integrated model is our answer to this reality. This is how it works — and why we believe it's the only honest approach.</p>
+      <button class="bc" onclick="alert('Full story coming soon!')">Read Full Story →</button>
+    </div>
+    <div class="bvis">
+      <span class="bvis-ic">🌳</span>
+      <span class="bvis-cap">"Address one challenge and you miss them all. Address all together and you change everything."</span>
+    </div>
+  </section>
+
+  <section class="bg-sec">
+    <div class="stag">All Stories</div>
+    <h2 class="s" style="margin-bottom:1.3rem">From the <em>Field & Forest</em></h2>
+    <div class="bcats">
+      <button class="catb act">All</button>
+      <button class="catb" onclick="activateCat(this)">Ecology</button>
+      <button class="catb" onclick="activateCat(this)">Education</button>
+      <button class="catb" onclick="activateCat(this)">Livelihoods</button>
+      <button class="catb" onclick="activateCat(this)">Community</button>
+      <button class="catb" onclick="activateCat(this)">Biodiversity</button>
+    </div>
+    <div class="bg-grid">
+      <div class="bcard"><div class="bc-top bc-g"><span class="bc-top-ic">🌸</span></div><div class="bc-body"><span class="btag">Biodiversity</span><h3>The Flowers Nobody Notices: Rare Plants of Kalvarayan</h3><div class="bm">2025 · 5 min</div><p>The Hildegardia tree blooms once a year. We spent three seasons documenting it. Here's why it matters for the entire ecosystem.</p><a href="#" class="rm">Read more →</a></div></div>
+      <div class="bcard"><div class="bc-top bc-c"><span class="bc-top-ic">🧺</span></div><div class="bc-body"><span class="btag">Livelihoods</span><h3>Lantana: The Weed That Became Our Teacher</h3><div class="bm">2025 · 7 min</div><p>It's thorny, invasive, and incredibly persistent. It's also the foundation of a small but growing women's crafts collective in three Kalvarayan hamlets.</p><a href="#" class="rm">Read more →</a></div></div>
+      <div class="bcard"><div class="bc-top bc-t"><span class="bc-top-ic">⚔️</span></div><div class="bc-body"><span class="btag">Education</span><h3>What It Means to Raise an Eco-Warrior in a Highland Village</h3><div class="bm">2024 · 6 min</div><p>The Eco-Warrior identity is more than a program name. It's a commitment to raise young people who see ecological responsibility as personal duty.</p><a href="#" class="rm">Read more →</a></div></div>
+      <div class="bcard"><div class="bc-top bc-s"><span class="bc-top-ic">💧</span></div><div class="bc-body"><span class="btag">Ecology</span><h3>The Streams We Almost Forgot: Water and the Kalvarayan Forest</h3><div class="bm">2024 · 6 min</div><p>The health of a forest shows most clearly in its water. A look at seasonal streams and what native trees have to do with water in these hills.</p><a href="#" class="rm">Read more →</a></div></div>
+      <div class="bcard"><div class="bc-top bc-sd"><span class="bc-top-ic">👩‍👧</span></div><div class="bc-body"><span class="btag">Community</span><h3>When Mothers Plant Trees: A Story from Keeraikadai</h3><div class="bm">2024 · 5 min</div><p>A woman named Meenakshi didn't want her children growing up in a village without trees. So she started planting them herself — and brought her neighbours.</p><a href="#" class="rm">Read more →</a></div></div>
+      <div class="bcard"><div class="bc-top bc-f"><span class="bc-top-ic">🏡</span></div><div class="bc-body"><span class="btag">Eco Village</span><h3>The Living Lab: What a Demonstration Centre Actually Teaches</h3><div class="bm">2024 · 8 min</div><p>The Eco Village is not a tourist attraction. It's a working proof of concept. Here's what colleges, government officers, and farmers have learned from visiting.</p><a href="#" class="rm">Read more →</a></div></div>
+    </div>
+  </section>
+
+  <section class="nl">
+    <div class="stag c lt" style="justify-content:center;color:var(--sand)">Stay Connected</div>
+    <h2>Notes from the Hills, in Your Inbox</h2>
+    <p>Join our mailing list for seasonal field dispatches, program updates, and stories from the Kalvarayan Hills.</p>
+    <div class="nl-f">
+      <input type="email" placeholder="your@email.com">
+      <button class="bc" onclick="alert('Thank you! Welcome to the movement.')">Subscribe</button>
+    </div>
+  </section>
+</div><!-- /blog -->
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="ft">
+    <div class="fb">
+      <div class="fb-logo">Aran <span>Mann</span> Foundation</div>
+      <div class="fb-sub">A Social Ventricle of Nannilam Eco Village · Kalvarayan Hills</div>
+      <p>Empowering highland communities through integrated health, education, and sustainable livelihoods in the Kalvarayan Hills, Tamil Nadu.</p>
+      <p style="margin-top:.5rem;font-size:.73rem;color:rgba(237,213,184,.28)">Official Email: info@aranmannfoundation.org</p>
+    </div>
+    <div class="fc"><h5>Navigate</h5><ul><li><a href="#" onclick="showPage('home');return false">Home</a></li><li><a href="#" onclick="showPage('impact');return false">Our Work</a></li><li><a href="#" onclick="showPage('involve');return false">Get Involved</a></li><li><a href="#" onclick="showPage('blog');return false">Stories</a></li></ul></div>
+    <div class="fc"><h5>Programs</h5><ul><li><a href="#" onclick="showPage('impact');return false">Native Nursery</a></li><li><a href="#" onclick="showPage('impact');return false">Eco-Warriors</a></li><li><a href="#" onclick="showPage('impact');return false">Lantana Training</a></li><li><a href="#" onclick="showPage('impact');return false">Tree Buddies</a></li><li><a href="#" onclick="showPage('impact');return false">Eco Village</a></li></ul></div>
+    <div class="fc"><h5>Contact</h5><ul><li><a href="mailto:info@aranmannfoundation.org">info@aranmannfoundation.org</a></li><li><a href="tel:+917708212999">77082 12999</a></li><li><a href="#">4-1863, Kallupatti Road, Salem</a></li><li><a href="https://www.nannilamecovillage.com" target="_blank">nannilamecovillage.com</a></li></ul></div>
+  </div>
+  <div class="fb-bot">
+    <p>© 2025 Aran Mann Foundation · 4-1863, Kallupatti Road, Salem, TN 636138</p>
+    <span class="fb-belief">"Rebuild relationships with soil, species, and society."</span>
+  </div>
+</footer>
+
+<script>
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+id).classList.add('active');
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
+  const el=document.getElementById('nav-'+id);if(el)el.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function activateCat(btn){
+  btn.closest('.bcats').querySelectorAll('.catb').forEach(b=>b.classList.remove('act'));
+  btn.classList.add('act');
+}
+</script>
+</body>
+</html>
